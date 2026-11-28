@@ -15,7 +15,7 @@ Each smell reads *what it is on this diff* → *the direction of the fix*.
 | Duplicated Code | The same logic shape in more than one hunk or file of this change | Extract the shape once, call it from both sites |
 | Long Function | A function that has grown past the point where its steps read as one idea | Extract the steps that have their own names; guard clauses over nesting |
 | Long Parameter List | Parameters accumulating on a call the change touches | Bundle the ones that travel together into a type, or pass the object that already holds them |
-| Feature Envy | A method reaching into another object's data more than its own | Move the method onto the data it envies |
+| Feature Envy | A method reaching into another object's data more than its own: writing, mutating, indexing or calling into its fields. A getter or setter in between is the same reach; a plain read of a value is not envy | Move the method onto the data it envies; a getter added in its place is not the fix |
 | Data Clumps | The same few fields or parameters keep travelling together — a type wanting to be born | Bundle them into one type and pass that |
 | Primitive Obsession | A string or number standing in for a domain concept with its own rules (money, ids, units) | Give the concept a small type of its own |
 | Repeated Switches | The same `switch` or `if`-cascade on the same type recurring across the change | Polymorphism, or one map both sites read |
