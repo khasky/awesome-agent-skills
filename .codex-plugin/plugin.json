@@ -26,6 +26,7 @@
   "interface": {
     "displayName": "Awesome Agent Skills",
     "shortDescription": "Review, test, audit, refactor and write with one skill set",
-    "category": "Coding"
+    "category": "Coding",
+    "composerIcon": "./assets/icon.svg"
   }
 }
