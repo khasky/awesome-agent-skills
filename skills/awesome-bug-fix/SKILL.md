@@ -123,7 +123,7 @@ Pattern: each fix reveals new coupling, shared state, or a problem in a differen
 - Stop and ask: Is this design fundamentally sound? Are we fixing symptoms of a bad structure?
 - Discuss with the user before more fix attempts. This is not a failed hypothesis — it may be the wrong architecture.
 
-When a fix is really an experiment (perf, flakiness, an unclear interaction), run it as an explicit Plan-Do-Check-Act loop: state a quantifiable success criterion before you change anything, make one change, measure against the criterion, then keep or revert. If three PDCA cycles show no progress, stop iterating and return to root-cause analysis — you're treating the wrong thing.
+When a fix is really an experiment (perf, flakiness, an unclear interaction), run it as an explicit Plan-Do-Check-Act loop: state a quantifiable success criterion before you change anything, make one change, measure against the criterion, then keep or revert. For a timing criterion, run the measurement several times before the first change to learn its spread: a change smaller than twice that spread is not a result in either direction. If three PDCA cycles show no progress, stop iterating and return to root-cause analysis — you're treating the wrong thing. When the goal is to make working code faster rather than to fix a fault, the work belongs to awesome-performance-optimize.
 
 ## Red flags (stop and return to Phase 1)
 

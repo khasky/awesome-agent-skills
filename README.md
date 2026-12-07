@@ -108,6 +108,7 @@ Qwen Code prefixes a plugin skill with the extension name: `awesome-agent-skills
 | Skill | What it does |
 | --- | --- |
 | [awesome-bug-fix](skills/awesome-bug-fix) | Reproduce → isolate root cause → fix → verify; no random edits |
+| [awesome-performance-optimize](skills/awesome-performance-optimize) | Makes code measurably faster: Amdahl-ranked targets, fast proxy benchmarks checked by rank correlation, every gain confirmed on the full benchmark |
 | [awesome-root-cause](skills/awesome-root-cause) | Root-cause analysis for incidents and process problems with no failing test: 5 Whys, fishbone, PDCA, A3 |
 | [awesome-error-standards](skills/awesome-error-standards) | Consistent error handling, retries, and user-facing messages |
 | [awesome-logging-standards](skills/awesome-logging-standards) | Structured logging, levels, and PII handling |

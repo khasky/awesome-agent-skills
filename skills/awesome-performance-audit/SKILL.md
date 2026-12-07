@@ -10,7 +10,7 @@ metadata:
 
 # Performance Audit
 
-Audit a server, API, or worker for the runtime and reliability failure modes that cause latency, memory, and throughput problems in production — before micro-optimizing random lines. Treats performance as an operational property with auditable evidence (profiles, traces, code paths, config), not a one-time benchmark. Read-only: it reports findings and a verdict; it never rewrites hot paths. Hand the report to the relevant dev workflow to fix.
+Audit a server, API, or worker for the runtime and reliability failure modes that cause latency, memory, and throughput problems in production — before micro-optimizing random lines. Treats performance as an operational property with auditable evidence (profiles, traces, code paths, config), not a one-time benchmark. Read-only: it reports findings and a verdict; it never rewrites hot paths. Hand the report to the relevant dev workflow to fix; a finding whose fix is a measured speedup of a hot path goes to awesome-performance-optimize.
 
 Measure, don't guess. Every finding cites its artifact — a profile, a GC trace, a heap delta, a code path, a config value. No profile, no number. A slow-looking loop is a lead; confirm it in a flame graph or trace before flagging.
 
@@ -26,8 +26,9 @@ Six audit tracks, run the ones in scope:
 
 1. Establish scope — one endpoint, one job class, or the whole service. Name the workload; perf is meaningless without "under what load".
 2. Gather evidence — CPU profile for hot paths, heap snapshots for growth, GC traces for pressure, request/job correlation to connect symptoms to workloads. Read code paths and config (timeouts, body limits, pool sizes). Keep the raw profiles and traces the audit pulled, named by target and timestamp and outside the repository, so a re-audit can diff against them instead of overwriting them.
-3. Measure the tail, not the average — p95/p99/max, not mean. Averages hide the requests that actually hurt.
-4. Score, gate, report — see Output.
+3. Measure the tail, not the average — p95/p99/max, not mean. Averages hide the requests that actually hurt. Any number compared against another (before and after, this build and the last) carries its run count and spread; a difference inside twice the run-to-run spread is noise, not a finding.
+4. Bound each fix by the time it can win — a path holding a share `w` of the measured time can buy at most `1 / (1 - w)` overall, however fast it becomes (Amdahl's law). Quote the share beside the fix direction, so a fix aimed at a path that holds a tenth of the time is read as one.
+5. Score, gate, report — see Output.
 
 Done when: the workload is named, the tail numbers are measured rather than estimated, every track in scope has been walked, and anything that could only be settled under real load is reported as unmeasured.
 
@@ -114,7 +115,7 @@ Run only when the scope includes a web frontend. Field data over lab data: a lab
 ## What not to flag
 
 - Premature micro-optimization — a `for` vs `.map`, a stray allocation off the hot path, string-concat style. No measured impact = not a finding.
-- Benchmarks that don't reflect prod — a synthetic loop with warm cache and no concurrency proves little; don't gate on it, and don't let one justify a rewrite.
+- Benchmarks that don't reflect prod — a synthetic loop with warm cache and no concurrency proves little; don't gate on it, and don't let one justify a rewrite. A smaller benchmark counts as evidence only once it has been shown to rank several versions of the code in the same order as the real workload does; until then its number is a lead.
 - Framework/runtime internals — the cost of the HTTP router or the GC algorithm itself is not the app's bug unless a profile pins real time there.
 - A framework feature not adopted, a size rule not met — a missing compiler, image component, signal or newer rendering mode, an HTML byte budget, an unused-CSS share: a lead when a trace pins the cost it would remove, never a finding on its own.
 - "Feels slow" with no artifact — return `NOT ASSESSED` for that path rather than guessing.
