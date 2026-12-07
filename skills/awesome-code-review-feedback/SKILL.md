@@ -4,7 +4,7 @@ description: "Handles review comments others left on the user's change: which po
 license: MIT
 metadata:
   author: Khasky
-  tags: ["code-review", "feedback", "workflow"]
+  tags: "code-review, feedback, workflow"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-review-feedback"
 ---
 

@@ -6,7 +6,7 @@ license: MIT
 compatibility: "Requires the Playwright MCP --extension bridge attached to the user's own logged-in Chrome or Edge. No headless browser, and no credential is ever typed or stored by the skill."
 metadata:
   author: Khasky
-  tags: ["marketing", "publishing", "social-media", "browser-automation", "playwright", "scheduling", "safety"]
+  tags: "marketing, publishing, social-media, browser-automation, playwright, scheduling, safety"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-content-publisher"
 ---
 

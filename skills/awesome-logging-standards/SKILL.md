@@ -4,7 +4,7 @@ description: "Applies structured logging: levels, PII redaction, request logging
 license: MIT
 metadata:
   author: Khasky
-  tags: ["logging", "reliability", "pii"]
+  tags: "logging, reliability, pii"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-logging-standards"
 ---
 

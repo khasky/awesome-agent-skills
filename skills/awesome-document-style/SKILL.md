@@ -4,7 +4,7 @@ description: "Line-edits Markdown documents into clear, specific, publication-re
 license: MIT
 metadata:
   author: Khasky
-  tags: ["writing", "editing", "markdown", "cleanup"]
+  tags: "writing, editing, markdown, cleanup"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-document-style"
 ---
 

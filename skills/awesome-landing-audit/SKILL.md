@@ -4,7 +4,7 @@ description: "Read-only audit of a landing page's conversion structure: primary 
 license: MIT
 metadata:
   author: Khasky
-  tags: ["landing-page", "conversion", "cta", "audit", "cro"]
+  tags: "landing-page, conversion, cta, audit, cro"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-landing-audit"
 ---
 

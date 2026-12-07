@@ -4,7 +4,7 @@ description: "Designs or reviews an HTTP API's shape before code: resources, ver
 license: MIT
 metadata:
   author: Khasky
-  tags: ["api", "design", "rest", "versioning", "pagination"]
+  tags: "api, design, rest, versioning, pagination"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-api-design"
 ---
 

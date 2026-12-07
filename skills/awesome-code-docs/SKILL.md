@@ -4,7 +4,7 @@ description: "Generates a full, cited technical documentation set for a codebase
 license: MIT
 metadata:
   author: Khasky
-  tags: ["documentation", "technical-writing", "reference", "architecture", "dependency-graph", "onboarding"]
+  tags: "documentation, technical-writing, reference, architecture, dependency-graph, onboarding"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-docs"
 ---
 

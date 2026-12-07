@@ -4,7 +4,7 @@ description: "Explains how a codebase works, local or from any git URL, as one i
 license: MIT
 metadata:
   author: Khasky
-  tags: ["onboarding", "codebase", "explain", "documentation", "architecture", "report"]
+  tags: "onboarding, codebase, explain, documentation, architecture, report"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-explainer"
 ---
 

@@ -4,7 +4,7 @@ description: "Plans a codebase as a bisectable series of commits that each build
 license: MIT
 metadata:
   author: Khasky
-  tags: ["git", "commit-splitting", "bisect", "conventional-commits", "code-analysis", "planning"]
+  tags: "git, commit-splitting, bisect, conventional-commits, code-analysis, planning"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-git-commit-plan"
 ---
 

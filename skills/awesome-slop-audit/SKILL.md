@@ -4,7 +4,7 @@ description: "Read-only audit of a repository for AI-slop markers in code, comme
 license: MIT
 metadata:
   author: Khasky
-  tags: ["audit", "ai-slop", "vibe-coding", "detection", "code-quality"]
+  tags: "audit, ai-slop, vibe-coding, detection, code-quality"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-slop-audit"
 ---
 

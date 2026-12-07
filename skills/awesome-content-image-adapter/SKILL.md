@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires a local way to write RGB PNG files at exact pixel sizes. Nothing is uploaded and no image service is called."
 metadata:
   author: Khasky
-  tags: ["content", "images", "social-media", "resize", "platforms"]
+  tags: "content, images, social-media, resize, platforms"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-content-image-adapter"
 ---
 

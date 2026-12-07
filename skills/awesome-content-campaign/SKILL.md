@@ -4,7 +4,7 @@ description: "Plans a scheduled batch of platform-fit posts about a product from
 license: MIT
 metadata:
   author: Khasky
-  tags: ["marketing", "content", "social-media", "writing", "scheduling"]
+  tags: "marketing, content, social-media, writing, scheduling"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-content-campaign"
 ---
 

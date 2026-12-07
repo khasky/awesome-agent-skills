@@ -4,7 +4,7 @@ description: "Multi-model panel review of a code change: blind reviewers, then o
 license: MIT
 metadata:
   author: Khasky
-  tags: ["code-review", "review", "multi-model", "subagents", "second-opinion"]
+  tags: "code-review, review, multi-model, subagents, second-opinion"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-review-jury"
 ---
 

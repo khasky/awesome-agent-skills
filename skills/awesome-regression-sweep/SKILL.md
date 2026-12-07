@@ -4,7 +4,7 @@ description: "Read-only sweep for regressions against a recorded baseline: typec
 license: MIT
 metadata:
   author: Khasky
-  tags: ["verification", "regression", "release-readiness", "wire-contract", "baseline", "read-only"]
+  tags: "verification, regression, release-readiness, wire-contract, baseline, read-only"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-regression-sweep"
 ---
 

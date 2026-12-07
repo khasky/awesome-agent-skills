@@ -4,7 +4,7 @@ description: "Makes code measurably faster against a slow real benchmark: profil
 license: MIT
 metadata:
   author: Khasky
-  tags: ["performance", "optimization", "benchmark", "profiling", "multi-fidelity", "subagents"]
+  tags: "performance, optimization, benchmark, profiling, multi-fidelity, subagents"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-performance-optimize"
 ---
 

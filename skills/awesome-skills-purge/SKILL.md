@@ -4,7 +4,7 @@ description: "Removes installed agent skills from every AI agent on the machine 
 license: MIT
 metadata:
   author: Khasky
-  tags: ["agent-skills", "uninstall", "cleanup", "cross-platform", "safety"]
+  tags: "agent-skills, uninstall, cleanup, cross-platform, safety"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-skills-purge"
 ---
 

@@ -4,7 +4,7 @@ description: "Read-only SEO audit of a site or web codebase: crawling, indexing,
 license: MIT
 metadata:
   author: Khasky
-  tags: ["seo", "audit", "programmatic-seo", "ai-search", "discoverability", "local-seo", "international-seo"]
+  tags: "seo, audit, programmatic-seo, ai-search, discoverability, local-seo, international-seo"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-seo-audit"
 ---
 

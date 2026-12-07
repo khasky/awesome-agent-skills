@@ -4,7 +4,7 @@ description: "Mines a codebase's real commands, conventions and boundaries into 
 license: MIT
 metadata:
   author: Khasky
-  tags: ["agents-md", "agent-instructions", "conventions", "onboarding", "documentation", "monorepo"]
+  tags: "agents-md, agent-instructions, conventions, onboarding, documentation, monorepo"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-agents-md-generator"
 ---
 

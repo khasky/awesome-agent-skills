@@ -4,7 +4,7 @@ description: "Applies consistent error handling: typed errors, operational vs pr
 license: MIT
 metadata:
   author: Khasky
-  tags: ["error-handling", "reliability", "api", "patterns"]
+  tags: "error-handling, reliability, api, patterns"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-error-standards"
 ---
 

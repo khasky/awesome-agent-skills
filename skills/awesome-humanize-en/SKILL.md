@@ -4,7 +4,7 @@ description: "Removes signs of AI writing from English text: cliches, filler, ja
 license: MIT
 metadata:
   author: Khasky
-  tags: ["writing", "editing", "english", "ai-cleanup", "humanizer"]
+  tags: "writing, editing, english, ai-cleanup, humanizer"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-humanize-en"
 ---
 

@@ -4,7 +4,7 @@ description: "Read-only security audit of source code: injection, secrets, authn
 license: MIT
 metadata:
   author: Khasky
-  tags: ["security", "audit", "vulnerabilities", "owasp"]
+  tags: "security, audit, vulnerabilities, owasp"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-security-audit"
 ---
 

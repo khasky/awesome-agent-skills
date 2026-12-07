@@ -4,7 +4,7 @@ description: "Read-only audit of a database layer: schema anti-patterns, query a
 license: MIT
 metadata:
   author: Khasky
-  tags: ["database", "audit", "schema", "sql", "migrations", "indexes", "tenancy"]
+  tags: "database, audit, schema, sql, migrations, indexes, tenancy"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-database-audit"
 ---
 

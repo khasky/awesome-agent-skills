@@ -4,7 +4,7 @@ description: "Checks public claims (site, README, store listing, privacy policy,
 license: MIT
 metadata:
   author: Khasky
-  tags: ["audit", "documentation", "copy", "drift", "cross-repo", "claims", "release-readiness"]
+  tags: "audit, documentation, copy, drift, cross-repo, claims, release-readiness"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-claims-audit"
 ---
 

@@ -4,7 +4,7 @@ description: "Read-only supply-chain audit of packages and agent extensions: loc
 license: MIT
 metadata:
   author: Khasky
-  tags: ["dependencies", "supply-chain", "audit", "cve", "licenses"]
+  tags: "dependencies, supply-chain, audit, cve, licenses"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-dependency-audit"
 ---
 

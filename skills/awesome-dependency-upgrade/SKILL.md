@@ -4,7 +4,7 @@ description: "Plans and executes dependency upgrades: batches by risk, changelog
 license: MIT
 metadata:
   author: Khasky
-  tags: ["dependencies", "upgrade", "supply-chain", "maintenance"]
+  tags: "dependencies, upgrade, supply-chain, maintenance"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-dependency-upgrade"
 ---
 

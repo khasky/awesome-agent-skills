@@ -4,7 +4,7 @@ description: "Builds a reusable profile of the user's own writing voice from the
 license: MIT
 metadata:
   author: Khasky
-  tags: ["writing", "voice", "style", "profile", "personalization", "content"]
+  tags: "writing, voice, style, profile, personalization, content"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-content-voice"
 ---
 

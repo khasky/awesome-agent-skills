@@ -4,7 +4,7 @@ description: "Fixes a bug through a runnable reproduction and its root cause. Us
 license: MIT
 metadata:
   author: Khasky
-  tags: ["debugging", "reliability", "root-cause"]
+  tags: "debugging, reliability, root-cause"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-bug-fix"
 ---
 

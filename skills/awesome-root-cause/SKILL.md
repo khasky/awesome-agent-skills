@@ -4,7 +4,7 @@ description: "Root-cause analysis for incidents, recurring failures and process 
 license: MIT
 metadata:
   author: Khasky
-  tags: ["incident", "postmortem", "root-cause", "process", "reliability"]
+  tags: "incident, postmortem, root-cause, process, reliability"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-root-cause"
 ---
 

@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires git; a host CLI (gh or glab) adds the pull-request and activity-log sources. Read-only, and it never writes to a remote."
 metadata:
   author: Khasky
-  tags: ["git", "forensics", "history-recovery", "repository-ops", "read-only"]
+  tags: "git, forensics, history-recovery, repository-ops, read-only"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-git-history-salvage"
 ---
 

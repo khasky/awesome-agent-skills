@@ -4,7 +4,7 @@ description: "Read-only audit of which tests are missing, weak, stale or mis-sco
 license: MIT
 metadata:
   author: Khasky
-  tags: ["testing", "audit", "coverage", "regression", "risk"]
+  tags: "testing, audit, coverage, regression, risk"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-test-gap-audit"
 ---
 

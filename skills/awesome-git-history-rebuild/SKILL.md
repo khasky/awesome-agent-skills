@@ -6,7 +6,7 @@ license: MIT
 compatibility: "Requires git and the GitHub CLI (gh) authenticated with push access to the target repository."
 metadata:
   author: Khasky
-  tags: ["git", "history-rewrite", "commit-splitting", "conventional-commits", "release", "force-push", "safety"]
+  tags: "git, history-rewrite, commit-splitting, conventional-commits, release, force-push, safety"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-git-history-rebuild"
 ---
 

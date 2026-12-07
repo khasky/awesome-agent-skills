@@ -4,7 +4,7 @@ description: "Writes a design doc or ADR: requirements and scale first, real alt
 license: MIT
 metadata:
   author: Khasky
-  tags: ["design", "adr", "architecture", "planning"]
+  tags: "design, adr, architecture, planning"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-design-doc"
 ---
 

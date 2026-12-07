@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Learn mode requires browser automation against the live site (the Playwright MCP --extension bridge, or an equivalent the agent already has). Apply mode needs none."
 metadata:
   author: Khasky
-  tags: ["writing", "style", "brand-voice", "crawling", "rewriting"]
+  tags: "writing, style, brand-voice, crawling, rewriting"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-style-mimic"
 ---
 

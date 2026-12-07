@@ -4,7 +4,7 @@ description: "Simplifies a written plan, design or spec against the system it ch
 license: MIT
 metadata:
   author: Khasky
-  tags: ["review", "planning", "design", "simplification", "over-engineering", "yagni", "kiss"]
+  tags: "review, planning, design, simplification, over-engineering, yagni, kiss"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-plan-simplify"
 ---
 

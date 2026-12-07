@@ -4,7 +4,7 @@ description: "Translates Russian text of any genre into natural English, keeping
 license: MIT
 metadata:
   author: Khasky
-  tags: ["translation", "russian", "english", "writing"]
+  tags: "translation, russian, english, writing"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-translate-ru-en"
 ---
 

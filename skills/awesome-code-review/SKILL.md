@@ -4,7 +4,7 @@ description: "Reviews a diff, patch or pull request for correctness, security an
 license: MIT
 metadata:
   author: Khasky
-  tags: ["code-review", "quality", "security", "review"]
+  tags: "code-review, quality, security, review"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-review"
 ---
 

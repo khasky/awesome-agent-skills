@@ -4,7 +4,7 @@ description: "Coding conventions that fill the gaps a project's own rules leave:
 license: MIT
 metadata:
   author: Khasky
-  tags: ["coding-standards", "conventions", "naming", "code-quality"]
+  tags: "coding-standards, conventions, naming, code-quality"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-standards"
 ---
 

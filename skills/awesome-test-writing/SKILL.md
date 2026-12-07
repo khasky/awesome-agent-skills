@@ -4,7 +4,7 @@ description: "Designs and writes tests that catch real regressions: unit, integr
 license: MIT
 metadata:
   author: Khasky
-  tags: ["testing", "quality", "regression", "fixtures"]
+  tags: "testing, quality, regression, fixtures"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-test-writing"
 ---
 

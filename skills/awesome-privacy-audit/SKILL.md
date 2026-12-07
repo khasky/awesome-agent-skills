@@ -4,7 +4,7 @@ description: "Read-only privacy audit of a codebase: what personal data it holds
 license: MIT
 metadata:
   author: Khasky
-  tags: ["privacy", "audit", "personal-data", "gdpr", "retention", "consent"]
+  tags: "privacy, audit, personal-data, gdpr, retention, consent"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-privacy-audit"
 ---
 

@@ -4,7 +4,7 @@ description: "Read-only WCAG audit of UI and markup with a concrete fix per find
 license: MIT
 metadata:
   author: Khasky
-  tags: ["accessibility", "a11y", "wcag", "audit", "frontend"]
+  tags: "accessibility, a11y, wcag, audit, frontend"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-accessibility-audit"
 ---
 

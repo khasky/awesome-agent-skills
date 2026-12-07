@@ -4,7 +4,7 @@ description: "Read-only audit of a whole codebase's design: module boundaries, d
 license: MIT
 metadata:
   author: Khasky
-  tags: ["architecture", "audit", "design", "modularity", "documentation", "yagni", "solid", "extensibility"]
+  tags: "architecture, audit, design, modularity, documentation, yagni, solid, extensibility"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-architecture-audit"
 ---
 

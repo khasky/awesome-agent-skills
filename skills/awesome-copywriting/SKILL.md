@@ -4,7 +4,7 @@ description: "Writes short product copy: headlines, titles, meta and store descr
 license: MIT
 metadata:
   author: Khasky
-  tags: ["copywriting", "microcopy", "marketing", "ux-writing", "headlines"]
+  tags: "copywriting, microcopy, marketing, ux-writing, headlines"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-copywriting"
 ---
 

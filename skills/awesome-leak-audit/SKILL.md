@@ -4,7 +4,7 @@ description: "Audits a public client (extension, app, SPA, CLI, SDK) for what it
 license: MIT
 metadata:
   author: Khasky
-  tags: ["security", "audit", "client", "leak-prevention"]
+  tags: "security, audit, client, leak-prevention"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-leak-audit"
 ---
 

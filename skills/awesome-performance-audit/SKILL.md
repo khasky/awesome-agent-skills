@@ -4,7 +4,7 @@ description: "Read-only performance and reliability audit: event loop, backpress
 license: MIT
 metadata:
   author: Khasky
-  tags: ["performance", "audit", "event-loop", "backpressure", "reliability", "resilience"]
+  tags: "performance, audit, event-loop, backpressure, reliability, resilience"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-performance-audit"
 ---
 

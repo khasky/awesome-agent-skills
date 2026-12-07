@@ -4,7 +4,7 @@ description: "Turns one source (article, guide, notes) into three posts for all 
 license: MIT
 metadata:
   author: Khasky
-  tags: ["content", "repurposing", "social-media", "writing"]
+  tags: "content, repurposing, social-media, writing"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-content-repurpose"
 ---
 

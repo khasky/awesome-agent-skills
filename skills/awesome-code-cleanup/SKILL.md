@@ -4,7 +4,7 @@ description: "Behavior-preserving cleanup of AI-like code noise: narrating comme
 license: MIT
 metadata:
   author: Khasky
-  tags: ["refactoring", "cleanup", "comments", "code-quality"]
+  tags: "refactoring, cleanup, comments, code-quality"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-code-cleanup"
 ---
 

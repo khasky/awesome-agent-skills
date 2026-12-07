@@ -6,7 +6,7 @@ license: MIT
 compatibility: "Requires git with push access to the target repository. A host CLI (gh or glab) enables the access gates; without one they are reported as unavailable."
 metadata:
   author: Khasky
-  tags: ["git", "history-rewrite", "force-push", "repository-ops", "safety"]
+  tags: "git, history-rewrite, force-push, repository-ops, safety"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-git-history-reset"
 ---
 

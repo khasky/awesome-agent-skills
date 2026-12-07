@@ -4,7 +4,7 @@ description: "Proofreads prose and reports grammar, logic and flow issues as sug
 license: MIT
 metadata:
   author: Khasky
-  tags: ["writing", "editing", "grammar", "proofreading", "copy-edit"]
+  tags: "writing, editing, grammar, proofreading, copy-edit"
   documentation: "https://github.com/khasky/awesome-agent-skills/tree/main/skills/awesome-grammar-check"
 ---
 
