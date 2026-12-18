@@ -118,6 +118,48 @@ def frontmatter_is_valid() -> list[str]:
     return fail
 
 
+COMMAND_ONLY_KEY = "disable-model-invocation"
+
+
+def command_only_skills_are_consistent() -> list[str]:
+    # A command-only skill has its description taken out of the agent's
+    # listing, so nothing but its name can start it. Three things then have to
+    # agree: the frontmatter, the README section that tells a user which
+    # skills to name, and the other skills - a handoff that tells the agent to
+    # start one is an instruction the agent cannot follow.
+    fail: list[str] = []
+    flagged = set()
+    for folder in skill_dirs():
+        path = folder / "SKILL.md"
+        if not path.exists():
+            continue
+        lines = read(path).splitlines()
+        end = lines.index("---", 1) if lines[:1] == ["---"] and "---" in lines[1:] else 0
+        for line in lines[1:end]:
+            if line.startswith(COMMAND_ONLY_KEY + ":"):
+                if line.split(":", 1)[1].strip() != "true":
+                    fail.append(f"{rel(path)}: {COMMAND_ONLY_KEY} must be 'true' or absent")
+                else:
+                    flagged.add(folder.name)
+
+    section = re.search(r"^## Command-only skills\n(.*?)(?=^## )", read(ROOT / "README.md"), re.S | re.M)
+    listed = set(re.findall(r"\*\*(awesome-[a-z0-9-]+)\*\*", section.group(1))) if section else set()
+    for name in sorted(flagged - listed):
+        fail.append(f"{name} sets {COMMAND_ONLY_KEY} and the README's command-only list omits it")
+    for name in sorted(listed - flagged):
+        fail.append(f"the README lists {name} as command-only and its frontmatter does not set {COMMAND_ONLY_KEY}")
+
+    handoff = re.compile(r'Skill tool with "(awesome-[a-z0-9-]+)"')
+    for folder in skill_dirs():
+        for path in [folder / "SKILL.md", *sorted((folder / "references").glob("*.md"))]:
+            if not path.exists():
+                continue
+            for target in sorted(set(handoff.findall(read(path))) & flagged):
+                fail.append(f"{rel(path)}: tells the agent to start {target}, which is command-only - "
+                            "have it ask the user to run that skill instead")
+    return fail
+
+
 def catalogs_list_every_skill() -> list[str]:
     skills = len(skill_dirs())
     readme = len(re.findall(r"^\| \[awesome-", read(ROOT / "README.md"), re.M))
@@ -608,6 +650,7 @@ def version_moves_with_skills() -> list[str]:
 
 CHECKS = [
     ("skill frontmatter is valid", frontmatter_is_valid),
+    ("command-only skills are flagged, listed and never auto-started", command_only_skills_are_consistent),
     ("every skill is in both catalogs", catalogs_list_every_skill),
     ("code fences are balanced", code_fences_are_balanced),
     ("catalogue links point at real skills", catalogue_links_resolve),
