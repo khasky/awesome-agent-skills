@@ -5,14 +5,32 @@
     "name": "Khasky",
     "url": "https://github.com/khasky"
   },
-  "description": "The Awesome Agent Skills collection, installable as a Claude Code plugin.",
+  "description": "Moved to khasky/agent-skills. This marketplace now installs the agent-skills plugin from there.",
   "plugins": [
     {
-      "name": "awesome-agent-skills",
-      "source": "./",
+      "name": "agent-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/khasky/agent-skills.git"
+      },
       "description": "Skills for AI coding agents: code review, test writing, design docs, debugging, security and dependency audits, git history surgery, refactoring, copywriting, and cleaning up AI-written code and text.",
       "license": "MIT",
-      "keywords": ["code-review", "testing", "security", "audit", "refactoring", "debugging", "git", "documentation", "copywriting", "content", "ai-cleanup"]
+      "keywords": [
+        "code-review",
+        "testing",
+        "security",
+        "audit",
+        "refactoring",
+        "debugging",
+        "git",
+        "documentation",
+        "copywriting",
+        "content",
+        "ai-cleanup"
+      ]
     }
-  ]
+  ],
+  "renames": {
+    "awesome-agent-skills": "agent-skills"
+  }
 }

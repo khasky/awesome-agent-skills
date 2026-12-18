@@ -563,9 +563,18 @@ def plugin_manifests_agree() -> list[str]:
     fail = []
     if plugin.get("name") != "awesome-agent-skills":
         fail.append(f"plugin.json name is {plugin.get('name')!r}")
-    entries = [p.get("name") for p in market.get("plugins", [])]
-    if entries != [plugin["name"]]:
-        fail.append(f"marketplace.json lists {entries}, expected [{plugin['name']!r}]")
+    # The project moved to khasky/agent-skills. Both marketplaces hand installed
+    # users over: one entry, the new plugin fetched from its own repository by a
+    # url source, and a rename so Claude Code rewrites the enabled key.
+    moved = {"source": "url", "url": "https://github.com/khasky/agent-skills.git"}
+    entries = [(p.get("name"), p.get("source")) for p in market.get("plugins", [])]
+    if entries != [("agent-skills", moved)]:
+        fail.append(f"marketplace.json does not list only agent-skills from khasky/agent-skills: {entries}")
+    if market.get("renames") != {plugin["name"]: "agent-skills"}:
+        fail.append(f"marketplace.json renames {market.get('renames')}, expected {{{plugin['name']!r}: 'agent-skills'}}")
+    gemini = json.loads(read(ROOT / "gemini-extension.json"))
+    if gemini.get("migratedTo") != "https://github.com/khasky/agent-skills":
+        fail.append(f"gemini-extension.json migratedTo is {gemini.get('migratedTo')!r}")
     for key in ("description", "version", "license"):
         if not plugin.get(key):
             fail.append(f"plugin.json is missing {key}")
@@ -601,10 +610,8 @@ def plugin_manifests_agree() -> list[str]:
     # installs from the remote branch instead of the checkout it was added from.
     codex_market = json.loads(read(ROOT / ".agents" / "plugins" / "marketplace.json"))
     entries = codex_market.get("plugins", [])
-    if [p.get("name") for p in entries] != [plugin["name"]]:
-        fail.append(f".agents/plugins/marketplace.json lists {[p.get('name') for p in entries]}, expected [{plugin['name']!r}]")
-    elif entries[0].get("source") != {"source": "local", "path": "./"}:
-        fail.append(f".agents/plugins/marketplace.json sources the plugin from {entries[0].get('source')!r}, not the repository itself")
+    if [(p.get("name"), p.get("source")) for p in entries] != [("agent-skills", moved)]:
+        fail.append(f".agents/plugins/marketplace.json does not list only agent-skills from khasky/agent-skills: {entries}")
     return fail
 
 

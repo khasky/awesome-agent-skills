@@ -46,9 +46,9 @@ jobs:
         run: |
           claude plugin validate .
           claude plugin marketplace add ./
-          claude plugin install awesome-agent-skills@awesome-agent-skills
+          claude plugin install agent-skills@awesome-agent-skills
           claude plugin list | tee list.txt
-          grep -A3 'awesome-agent-skills@awesome-agent-skills' list.txt | grep -q 'enabled'
+          grep -A3 'agent-skills@awesome-agent-skills' list.txt | grep -q 'enabled'
 
       - name: Codex
         env:
@@ -56,9 +56,9 @@ jobs:
         run: |
           mkdir -p "$CODEX_HOME"
           codex plugin marketplace add ./
-          codex plugin add awesome-agent-skills@awesome-agent-skills
+          codex plugin add agent-skills@awesome-agent-skills
           codex plugin list | tee list.txt
-          grep 'awesome-agent-skills@awesome-agent-skills' list.txt | grep -q 'installed, enabled'
+          grep 'agent-skills@awesome-agent-skills' list.txt | grep -q 'installed, enabled'
           # The plugin is only as good as the skills it copied.
           test "$(find "$CODEX_HOME/plugins/cache" -name SKILL.md | wc -l)" -eq "$(ls skills | wc -l)"
 
@@ -68,10 +68,10 @@ jobs:
         run: |
           mkdir -p "$COPILOT_HOME"
           copilot plugin marketplace add ./
-          copilot plugin install awesome-agent-skills@awesome-agent-skills | tee install.txt
+          copilot plugin install agent-skills@awesome-agent-skills | tee install.txt
           grep -q "Installed $(ls skills | wc -l) skills" install.txt
           copilot plugin list | tee list.txt
-          grep 'awesome-agent-skills@awesome-agent-skills' list.txt | grep -q 'enabled'
+          grep 'agent-skills@awesome-agent-skills' list.txt | grep -q 'enabled'
 
       - name: Gemini CLI
         env:
